@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="411dp"
+    android:layout_height="731dp"
+    tools:context=".calculate"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Кредитный калькулятор"
+        android:textSize="24dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="65dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:background="@color/sberbackgriund"
+        android:layout_marginTop="45dp"
+        android:orientation="vertical"
+        >
+        <LinearLayout
+            android:layout_width="268dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="72dp"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/cornerwhite"
+            android:orientation="vertical"
+
+            >
+            <TextView
+                android:id="@+id/creditvalue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сумма кредита"
+                android:textColor="@color/black"
+                android:textSize="18dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="63dp"
+                android:textStyle="bold"
+                />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="160dp"
+            android:layout_height="35dp"
+            android:layout_marginLeft="125dp"
+            android:layout_marginTop="110dp"
+            android:background="@drawable/cornerwhite"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/srokcredita"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Срок кредита"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="40dp"
+                android:textStyle="bold"
+
+                />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="268dp"
+            android:layout_height="55dp"
+            android:layout_marginLeft="72dp"
+            android:layout_marginTop="65dp"
+            android:background="@drawable/cornerwhite"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/platez"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ежемесячный \nплатеж"
+                android:textColor="@color/black"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="75dp"
+                android:gravity="center"
+                />
+
+
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/but"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:text="Рассчитать"
+            android:textSize="24dp"
+            android:textColor="@color/white"
+            android:layout_marginTop="70dp"
+            android:layout_marginLeft="30dp"
+            android:background="@drawable/roundbut"
+
+            />
+    </LinearLayout>
+</LinearLayout>

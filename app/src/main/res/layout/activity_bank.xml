@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="411dp"
+    android:layout_height="731dp"
+    tools:context=".Bank"
+    android:orientation="vertical">
+<ImageView
+    android:layout_width="78dp"
+    android:layout_height="70dp"
+    android:src="@drawable/sberlogo"/>
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textSize="36dp"
+    android:text="Регистрация"
+    android:paddingLeft="98dp"
+    android:textColor="@color/black"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:background="@color/sberbackgriund"
+        android:layout_marginTop="41dp"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Введите ваш логин и пароль"
+            android:paddingTop="49dp"
+            android:textColor="@color/black"
+            android:paddingLeft="55dp"/>
+<EditText
+    android:id="@+id/namein"
+    android:layout_width="282dp"
+    android:layout_height="wrap_content"
+    android:textColorHint="@color/black"
+    android:hint="Логин"
+    android:paddingTop="13dp"
+    android:layout_marginLeft="55dp"/>
+
+
+        <EditText
+            android:id="@+id/passin"
+            android:layout_width="282dp"
+            android:layout_height="wrap_content"
+            android:hint="Пароль"
+            android:paddingTop="41dp"
+            android:textColorHint="@color/black"
+            android:layout_marginLeft="55dp"/>
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/Login"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:text="Войти"
+            android:textSize="24dp"
+            android:layout_marginTop="183.5dp"
+            android:layout_marginLeft="30dp"
+            android:background="@drawable/roundbut"
+
+            />
+
+
+    </LinearLayout>
+
+</LinearLayout>
